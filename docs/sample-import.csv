@@ -1,0 +1,4 @@
+asset_id,temperature,vibration,pressure,rpm,current,age_hours,load
+AP-001,70,3,7,2000,22,4000,65
+AP-002,95,8,5.8,1900,35,7000,85
+AP-003,74,4,6.8,2100,24,4600,70
